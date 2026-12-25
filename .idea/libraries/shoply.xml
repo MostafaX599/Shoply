@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="shoply">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/shoply.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
